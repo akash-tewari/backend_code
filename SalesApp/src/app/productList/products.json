@@ -1,0 +1,14 @@
+{"products":[{
+    "productType":"Mobile",
+    "productName":"Samsung Galaxy S25 Ultra 5G",
+    "productImg":"https://th.bing.com/th/id/OIP.8sXrMDzfUzGmgfBHlUTzDQHaHa?w=193&h=193&c=7&r=0&o=7&pid=1.7&rm=3",
+    "price":"280",
+    "specs":"Titanium Whitesilver, 12GB RAM, 256GB Storage"
+  },
+  {
+    "productType":"Bag",
+    "productName":"Gucci leather Bag",
+    "productImg":"https://media.gucci.com/style/DarkGray_Center_0_0_2400x2400/1656695743/686864_10ODT_1060_007_057_0006_Light-Gucci-Bamboo-1947-top-handle-bag.jpg",
+    "price":"300"
+  }
+]}

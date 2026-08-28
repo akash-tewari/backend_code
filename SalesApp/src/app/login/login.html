@@ -1,0 +1,14 @@
+<form action="" [formGroup]="loginform">
+    <div class="container d-flex justify-content-centre align-items-centre flex-column">
+    <h3 class="text-primary pb-1rem">Login</h3>
+    <mat-form-field>
+        <mat-label>Email</mat-label>
+        <input matInput placeholder="Enter your email" formControlName="email">
+    </mat-form-field>
+    <mat-form-field>
+        <mat-label>Password</mat-label>
+        <input matInput type="password" placeholder="Enter your password" formControlName="password">
+    </mat-form-field>
+    <button mat-raised-button color="primary" class="loginBtn" (click)="readData()">Submit</button>
+    </div>
+</form>

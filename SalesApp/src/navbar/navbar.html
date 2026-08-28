@@ -1,0 +1,50 @@
+<mat-toolbar>
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=account_circle" />
+ <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Mozilla+Headline:wght@200..700&display=swap" rel="stylesheet">
+  <button matIconButton class="example-icon" aria-label="Example icon-button with menu icon" (click)="sidenav.toggle()">
+      <mat-icon class="menuIcon">menu</mat-icon>
+    </button>
+  
+  <span class="appName">SalesApp</span>
+  <span class="example-spacer"></span>
+
+  <div class="searchContainer"><input matInput class="searchBox"><button><mat-icon>search</mat-icon></button></div>
+  <div class="actions">
+    <a matButton class="orders"><mat-icon>shopping_basket</mat-icon>Orders</a>
+    <a matButton class="shopCart"><mat-icon>shopping_cart</mat-icon>Cart</a>
+    <a matButton color="primary" class="loginBtn" routerLink="/login" *ngIf="!(auth.user$ | async)">Sign in</a>
+  </div>
+  
+  
+  <!-- <button #account matIconButton class="example-icon favorite-icon" [mat-menu-trigger-for]="menu">
+    <mat-icon>account_circle</mat-icon>
+  </button>
+  <button matIconButton class="example-icon" (click)="logOut()">
+    <mat-icon>logout</mat-icon>
+  </button> -->
+
+  
+    <!-- <mat-menu #menu="matMenu" class="menu">
+      <button mat-menu-item (click)="this.route.navigate(['register'])">Register</button>
+      <button mat-menu-item>Log in</button>
+    </mat-menu> -->
+  
+</mat-toolbar>
+<mat-sidenav-container>
+      <mat-sidenav #sidenav mode="over" align="start" class="sidenav">
+          <mat-nav-list>
+            @for (item of ['Register','Products','About'];track item){
+              <a class="options" (click)="this.route.navigateByUrl(item.toLowerCase());sidenav.close()" mat-list-item>{{item}}</a>
+            }
+            
+          </mat-nav-list>
+      </mat-sidenav>
+  <!-- <ng-container [ngTemplateOutlet]="temp" ></ng-container> -->
+   
+  <mat-sidenav-content>
+    <router-outlet></router-outlet>
+    </mat-sidenav-content>
+</mat-sidenav-container>

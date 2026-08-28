@@ -1,0 +1,17 @@
+@if (load.loading()){
+    <div class="spinner-overlay">
+       
+  <mat-spinner diameter="70"></mat-spinner>
+
+    </div>
+}
+@if(haserror()){
+    <app-error-page [errmsg]="message"></app-error-page>
+}
+@else{
+    <app-navbar></app-navbar>
+    
+        <!-- <router-outlet></router-outlet> -->
+
+
+}

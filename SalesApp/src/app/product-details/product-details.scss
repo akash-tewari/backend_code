@@ -1,0 +1,45 @@
+.container{
+    display: flex;
+    flex-direction: row;
+    margin-top: 1rem;
+    margin-left:4rem ;
+    // justify-content: space-between;
+}
+.product_description{
+    position: relative;
+    left: 1rem;
+}
+
+.actionArea{
+    display: flex;
+    align-self: baseline;
+    flex-wrap: wrap;
+    align-content: end;
+    position: relative;
+    left:2rem;
+    border: 1px solid rgb(163, 163, 163);
+    border-radius: 0.5rem;
+    height: 400px;
+    padding: 2rem;
+    justify-content: space-evenly;
+}
+
+button{
+    justify-content: center;
+    width: 100%;
+    text-align: center;
+    background-color: rgb(247, 198, 93);
+    align-content: space-between;
+}
+
+button:first-child{
+    margin-bottom: 0.5rem;
+}
+
+.price{
+    float: inline-start;
+    position: relative;
+    top:2rem;
+
+    align-self: flex-end;
+}

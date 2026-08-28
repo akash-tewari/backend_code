@@ -1,0 +1,17 @@
+<!-- <p>{{product.productType}}</p> -->
+<div class='container'>
+    <img src="{{product.productImg}}" width="500" height="500">
+    
+    <div class="product_description">
+        <span>
+            <p class="fs-1">{{product.productName}}</p>
+            <span>{{product.specs}}</span>
+            <mat-divider></mat-divider>
+            <p class="price fs-5">${{product.price}}</p>
+        </span>
+    </div>
+    <div class="actionArea">
+        <button matButton>Buy now</button>
+        <button matButton>Add to cart</button>
+    </div>
+</div>

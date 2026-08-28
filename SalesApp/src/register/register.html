@@ -1,0 +1,51 @@
+<div class="container d-flex justify-content-centre align-items-centre">
+<form [formGroup]="registerForm" (ngSubmit)="onSubmit()" action="/submit">
+    <h2 class="text-primary pb-1rem">Register</h2>
+
+    <mat-form-field>
+        <mat-label>Username</mat-label>
+        <input
+            matInput
+            placeholder="Enter your username"
+            formControlName="userName">
+    </mat-form-field>
+
+    <mat-form-field>
+        <mat-label>Email</mat-label>
+        <input
+            matInput
+            placeholder="Enter your email"
+            formControlName="email">
+    </mat-form-field>
+
+    <mat-form-field>
+        <mat-label>Password</mat-label>
+        <input
+            matInput
+            type="password"
+            id="password"
+            placeholder="Enter your password"
+            formControlName="password" (input)="calculateStrength(password.value)" (input)="setColor(strength)" >
+            
+    </mat-form-field>
+    <!-- @if (!password.hasError('hasUpperCaseorLowerCase') && password.value!='') {
+                <mat-progress-bar mode="determinate" [value]="calculatePercent()" color="primary"></mat-progress-bar>
+        }
+    @else if(!password.hasError('hasNumber') && password.value!=''){
+            <mat-progress-bar mode="determinate" [value]="calculatePercent()" color="primary"></mat-progress-bar>
+    }
+    @else if(!password.hasError('hasSpcChar') && password.value!=''){
+                <mat-progress-bar mode="determinate" [value]="calculatePercent()" color="primary"></mat-progress-bar>
+    }
+     -->
+    @if(password.value!=''){
+        <mat-progress-bar mode="determinate" [value]="strength" id="progress"></mat-progress-bar>
+    }
+    
+
+    <button mat-raised-button color="primary" class="button-slide-in" type="submit">
+        Submit
+    </button>
+
+</form>
+</div>

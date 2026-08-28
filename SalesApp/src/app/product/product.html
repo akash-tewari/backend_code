@@ -1,0 +1,43 @@
+<div class="container">
+    <div class="sideBar">
+        <h5>Sort options</h5>
+        <mat-radio-group>
+            @for (option of ['high-to-low','low-to-high','None'];track option){
+            
+                <mat-radio-button #options [value]="option" (click)="onSelect(options.value)">{{option}}</mat-radio-button>
+            }
+        </mat-radio-group>
+        
+    </div>
+    @if(sortCalled==false){
+    @for (item of productList;track item){
+    <mat-card class="product">
+        <img mat-card-image src={{item.productImg}} width="300px" height="300px" (click)="onclick(item)">
+        <mat-card-content>
+            <span>{{item.productName}}</span>
+            <span class="price">${{item.price}}</span>
+        </mat-card-content>
+        <!-- <mat-card-actions>
+            <button matButton>Buy</button>
+            <button matButton>Add to cart</button>
+        </mat-card-actions> -->
+    </mat-card>
+}
+}
+@else{
+    @for (item of productList;track item){
+    <mat-card class="product">
+        <img mat-card-image src={{item.productImg}} width="300px" height="300px" (click)="onclick(item)">
+        <mat-card-content>
+            <span>{{item.productName}}</span>
+            <span class="price">${{item.price}}</span>
+        </mat-card-content>
+        <!-- <mat-card-actions>
+            <button matButton>Buy</button>
+            <button matButton>Add to cart</button>
+        </mat-card-actions> -->
+    </mat-card>
+}
+}
+    
+</div>

@@ -9,7 +9,11 @@
   "license": "ISC",
   "description": "",
   "dependencies": {
+    "@angular/platform-browser-dynamic": "^22.0.0",
+    "bcrypt": "^6.0.0",
+    "cors": "^2.8.6",
     "express": "^5.2.1",
+    "express-session": "^1.19.0",
     "firebase-admin": "^13.10.0"
   },
   "devDependencies": {
