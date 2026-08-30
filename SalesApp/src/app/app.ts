@@ -15,7 +15,7 @@ import { AuthService } from './auth-service';
 
 @Component({
   selector: 'app-root',
-  imports: [ MatFormFieldModule, MatInputModule, ReactiveFormsModule, MatButtonModule, MatProgressSpinnerModule, ErrorPage, Navbar],
+  imports: [MatFormFieldModule, MatInputModule, ReactiveFormsModule, MatButtonModule, MatProgressSpinnerModule, ErrorPage, Navbar, RouterOutlet],
   templateUrl: './app.html',
   styleUrl: './app.scss'
 })

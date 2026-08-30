@@ -1,0 +1,7 @@
+<section class="sideBar">
+    <mat-nav-list>
+        <a mat-list-item (mouseover)="moved=true" (mouseleave)="moved=false"><mat-icon>home</mat-icon>@if(moved){<span>Home</span>}</a>
+        <a mat-list-item (mouseover)="moved=true" (mouseleave)="moved=false"><mat-icon>shop</mat-icon>@if(moved){<span>Products</span>}</a>
+        <a mat-list-item (mouseover)="moved=true" (mouseleave)="moved=false"><mat-icon>add_shopping_cart</mat-icon>@if(moved){<span>Orders</span>}</a>
+    </mat-nav-list>
+</section>

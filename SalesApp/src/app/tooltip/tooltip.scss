@@ -1,0 +1,72 @@
+.example-spacer {
+  flex: 1 1 auto;
+}
+mat-toolbar{
+  background-color: rgb(80, 114, 103);
+  
+}
+.appName{
+  color: white;
+  font-family: 'Anton', sans-serif;
+  font-size: large;
+  padding-left: 0.5rem;
+}
+.actions{
+  display: flex;
+  flex-direction: row;
+  
+  
+//   justify-items: center;
+//   align-content: center;
+//   justify-content: center;
+  
+  a{
+    text-decoration: none;
+    color: white;
+    padding-right: 1rem;
+    cursor: pointer;
+    font-size: medium;
+    display: flex;
+  // font-weight: bold;
+  
+    height: fit-content;
+  }
+
+  a:hover{
+    color:rgb(154, 226, 226);
+  }
+  
+  a:active{
+    font-size: small;
+    transition: 200ms;
+  }
+}
+.menuIcon{
+    top: 0.5rem;
+    bottom: 0.25rem;
+    color: white;
+    font-weight: bold;
+    // font-style:'Anton', sans-serif;
+}
+.searchContainer{
+  display: flex;
+  flex-direction: row;
+  margin-right:calc(100vw/5);
+  align-items: center;
+  box-sizing: border-box;
+  
+
+  button{
+    display: flex;
+    background-color: #ffff;
+    width: fit-content;
+    height: 2rem;
+    align-items: center;
+    background-color:rgb(245, 183, 69) ;
+
+  }
+}
+button{
+  border: none;
+  background-color: transparent;
+}

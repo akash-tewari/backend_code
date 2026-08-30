@@ -1,1 +1,86 @@
-<h1>{{message}}</h1>
+<app-tooltip [page]='"dashboard"'></app-tooltip>
+<div class="container">
+<app-side-bar></app-side-bar>
+
+<!-- <mat-sidenav-container id="side">
+    <mat-sidenav #sidenav mode="push" opened>
+        <mat-nav-list>
+            @for(item of ['Dashboard','My Products','Orders','Customers','Categories','Analytics','Settings'];track item){
+                <a href="" mat-list-item>{{item}}</a>
+            }
+        </mat-nav-list>
+    </mat-sidenav>
+    <mat-sidenav-content> -->
+    <div class="contents">
+
+        
+    <section class="welcomeBox">
+        <h1>Welcome {{message}}</h1>
+        <p class="fs-4">Here's what's going on with your store,</p>
+    </section>
+    <section class="activityBox">
+        <h3>Activity</h3>
+        <div class="cards">
+        <mat-card>
+            <mat-card-header>
+                <mat-card-title>Revenue</mat-card-title>
+                <mat-card-subtitle></mat-card-subtitle>
+            </mat-card-header>
+            <!-- <img matCardImage src="Card wide image source"> -->
+            <mat-card-content>
+                Your revenue till now.
+            </mat-card-content>
+            <!-- <mat-card-actions align="start">
+                <button mat-button (click)="onAction1">Action1</button>
+                
+            </mat-card-actions>
+            <mat-card-footer>
+                Footer
+            </mat-card-footer> -->
+        </mat-card>
+        <mat-card>
+            <mat-card-header>
+                <mat-card-title>Orders</mat-card-title>
+                <mat-card-subtitle></mat-card-subtitle>
+            </mat-card-header>
+            <!-- <img matCardImage src="Card wide image source"> -->
+            <mat-card-content>
+                How many people ordered?
+            </mat-card-content>
+            <!-- <mat-card-actions align="start">
+                <button mat-button (click)="onAction1">Action1</button>
+                
+            </mat-card-actions>
+            <mat-card-footer>
+                Footer
+            </mat-card-footer> -->
+        </mat-card>
+        <mat-card>
+            <mat-card-header>
+                <mat-card-title>Products</mat-card-title>
+                <mat-card-subtitle></mat-card-subtitle>
+            </mat-card-header>
+            <!-- <img matCardImage src="Card wide image source"> -->
+            <mat-card-content>
+                Your products demand
+            </mat-card-content>
+            <!-- <mat-card-actions align="start">
+                <button mat-button (click)="onAction1">Action1</button>
+                
+            </mat-card-actions>
+            <mat-card-footer>
+                Footer
+            </mat-card-footer> -->
+        </mat-card>
+        </div>
+    </section>
+    <section class="overview">
+        <h3>Sales overview</h3>
+        <div class="graph">
+            
+        </div>
+    </section>
+    </div>
+<!-- </mat-sidenav-content>
+</mat-sidenav-container> -->
+</div>

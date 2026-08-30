@@ -12,7 +12,7 @@ import { MatCardModule } from '@angular/material/card';
 
 @Component({
   selector: 'app-home',
-  imports: [MatToolbarModule, MatIconModule, MatButtonModule, MatMenuModule, MatSidenavModule, RouterLink, MatDivider,MatChipsModule,MatCardModule],
+  imports: [MatToolbarModule, MatIconModule, MatButtonModule, MatMenuModule, MatSidenavModule, RouterLink, MatDivider, MatChipsModule, MatCardModule, Navbar],
   templateUrl: './home.html',
   styleUrl: './home.scss',
 })

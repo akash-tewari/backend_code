@@ -1,0 +1,91 @@
+
+app-side-bar{
+    height:100%;
+    // position: fixed;
+}
+
+.container {
+  display: flex;
+    
+  
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+// .container {
+//     margin: 0;
+//     padding: 0;
+//     display: flex;
+//     flex: 1;
+//     flex-direction: row;
+//     // align-items: stretch;
+//     width: 100%;
+//     min-width: 0;
+//     overflow-x: hidden;
+// }
+
+.contents {
+    
+
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    flex: 1;
+    min-width: 0;
+    .welcomeBox,.activityBox,.overview{
+        width: 98vw;
+    }
+
+
+    // overflow-x: hidden;
+    .welcomeBox{
+        
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        p{
+            position: relative;
+            margin-top: 0.5rem;
+        }
+    }
+}
+
+.welcomeBox {
+    position: relative;
+    height: 40vh;
+    width: 100%;
+}
+
+.activityBox {
+    position: relative;
+    width: 100%;
+
+    mat-card {
+        margin-top: 1.5rem;
+    }
+}
+
+.cards {
+    display: flex;
+    flex-direction: row;
+
+    justify-content: space-evenly;
+
+    width: 100%; // Important: remove 89vw
+    max-width: 100%;
+
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.overview{
+    h3{
+        position: relative;
+        margin-top: 4rem;
+    }
+}
+
+.graph{
+    height: 60vh;
+}

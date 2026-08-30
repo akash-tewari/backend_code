@@ -12,6 +12,7 @@ import { AsyncPipe } from '@angular/common';
 import { MatInput } from "@angular/material/input";
 import { FormsModule } from "@angular/forms";
 import { MatAnchor } from "@angular/material/button";
+import { Tooltip } from "../app/tooltip/tooltip";
 
 @Component({
   selector: 'app-navbar',
@@ -30,7 +31,9 @@ import { MatAnchor } from "@angular/material/button";
     AsyncPipe,
     MatInput,
     FormsModule,
-    MatAnchor
+    MatAnchor,
+    NgTemplateOutlet,
+    Tooltip
 ],
   templateUrl: './navbar.html',
   styleUrl: './navbar.scss',
@@ -38,6 +41,7 @@ import { MatAnchor } from "@angular/material/button";
 export class Navbar {
   @Input() temp:TemplateRef<unknown> | undefined;
   btnStatus: boolean=true;
+  @Input() show: any;
   constructor(public route:Router,private api:Api, public auth:AuthService) {
     
     

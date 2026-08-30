@@ -1,0 +1,46 @@
+// .sideBar{
+//     height: 100%;
+//     width: fit-content;
+//     position: sticky;
+//     top:0;
+//     float: left;
+//     transition: width 0.3s ease;
+//     // background-color: rgb(233, 233, 233);
+//     // flex-shrink: auto;
+//     // position: fixed;
+//     // top: 0;
+//     // vertical-align: middle;
+    
+// }
+
+.sideBar {
+  position: fixed;
+  top: 4rem;
+  left: 0;
+
+  width: fit-content;
+  height: 100vh;
+
+  z-index: 1000;
+
+//   overflow-y: auto;
+  overflow-x: hidden;
+
+  transition: width 0.3s ease;
+}
+
+mat-nav-list{
+    
+    a{
+        display: flex;
+        align-items: center;
+        justify-items: center;
+        
+        
+    }
+    a:hover{
+        width: 12rem;
+        transition: 50ms;
+        
+    }
+}
